@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Welcome to Distributed Systems and Reliability.
+
+00:00:05.000 --> 00:00:10.000
+Measure reliability at the edge from the customer's perspective.
+
+00:00:10.000 --> 00:00:15.000
+Your 28-day error budget balances release velocity with stability.
+
+00:00:15.000 --> 00:00:20.000
+Chapter 2: Multi-window burn alerting reduces noisy midnight pages.
+
+00:00:20.000 --> 00:00:25.000
+Confirming both long and short windows avoids alerting on brief blips.
+
+00:00:25.000 --> 00:00:30.000
+When error budgets hit zero, teams pause features to harden systems.
+
+00:00:30.000 --> 00:00:35.000
+Chapter 3: Cutting recovery time through automated canary rollbacks.
+
+00:00:35.000 --> 00:00:40.000
+Separate detection latency from mitigation execution speed.
+
+00:00:40.000 --> 00:00:45.000
+Open the workbook to configure your own service SLO sheet.

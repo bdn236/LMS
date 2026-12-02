@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Welcome to Interface Craft and Design Systems.
+
+00:00:05.000 --> 00:00:10.000
+Separate raw color palettes from semantic surface and action tokens.
+
+00:00:10.000 --> 00:00:15.000
+Use spatial rhythm and typography before reaching for heavy card borders.
+
+00:00:15.000 --> 00:00:20.000
+Chapter 2: Designing tactile surfaces that stay readable in light and dark.
+
+00:00:20.000 --> 00:00:25.000
+Every selected tab or error state needs a non-color visual indicator.
+
+00:00:25.000 --> 00:00:30.000
+Check 3-to-1 boundary contrast on inputs and form controls.
+
+00:00:30.000 --> 00:00:35.000
+Chapter 3: Auditing component states across keyboard and pointer input.
+
+00:00:35.000 --> 00:00:40.000
+Consistent spacing scales eliminate visual noise across complex screens.
+
+00:00:40.000 --> 00:00:45.000
+Open the workbook to audit your own token hierarchy.

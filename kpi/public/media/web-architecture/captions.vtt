@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Welcome to Modern Web Architecture and Performance.
+
+00:00:05.000 --> 00:00:10.000
+Deliver clean semantic HTML before hydrating interactive islands.
+
+00:00:10.000 --> 00:00:15.000
+Explicit media aspect ratios keep cumulative layout shift near zero.
+
+00:00:15.000 --> 00:00:20.000
+Chapter 2: Measuring Largest Contentful Paint and Interaction to Next Paint.
+
+00:00:20.000 --> 00:00:25.000
+Break up synchronous main-thread work so clicks respond immediately.
+
+00:00:25.000 --> 00:00:30.000
+Use native dialog and popover primitives for reliable top-layer focus.
+
+00:00:30.000 --> 00:00:35.000
+Chapter 3: Progressive enhancement with feature-detected polyfills.
+
+00:00:35.000 --> 00:00:40.000
+Test every flow on mobile viewports and throttled connections.
+
+00:00:40.000 --> 00:00:45.000
+Review the workbook to benchmark your own production routes.
